@@ -1,0 +1,6 @@
+{
+  "name": "Banda Os Piratas",
+  "description": "Conheça a Banda Os Piratas, confira os próximos shows, veja fotos e entre em contato para contratar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
